@@ -73,14 +73,26 @@ a {
     }
 
 .dropdown-menu {
+    --bs-dropdown-bg: #0f1829;
+    --bs-dropdown-link-color: #e6ecf5;
+    --bs-dropdown-link-hover-color: #f99e1a;
+    --bs-dropdown-link-hover-bg: rgba(249, 158, 26, 0.2);
     background-color: #0f1829;
     border: 1px solid rgba(249, 158, 26, 0.4);
 }
 
-.dropdown-item:hover {
-    background-color: rgba(249, 158, 26, 0.2);
-    color: var(--ow-orange);
+.dropdown-item {
+    color: #e6ecf5;
+    font-family: 'Barlow Condensed', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
 }
+
+    .dropdown-item:hover,
+    .dropdown-item:focus {
+        background-color: rgba(249, 158, 26, 0.2);
+        color: var(--ow-orange);
+    }
 
 /* Main content panel */
 main[role="main"] {
@@ -138,8 +150,24 @@ main[role="main"] {
 
 /* Hero database table */
 .table {
+    --bs-table-color: #e6ecf5;
     --bs-table-bg: transparent;
+    --bs-table-hover-color: #ffffff;
     --bs-table-hover-bg: rgba(249, 158, 26, 0.12);
+    --bs-table-border-color: rgba(255, 255, 255, 0.15);
+    color: #e6ecf5;
+}
+
+    .table > :not(caption) > * > * {
+        color: #e6ecf5;
+    }
+
+    .table > tbody > tr:hover > * {
+        color: #ffffff;
+    }
+
+.text-muted {
+    color: #9fb0c8 !important;
 }
 
     .table thead th {

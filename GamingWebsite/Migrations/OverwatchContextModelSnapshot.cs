@@ -115,7 +115,7 @@ namespace GamingWebsite.Migrations
                             Id = 6,
                             Description = "Flying support whose healing projectiles also damage enemies. Lifeline lets the cat tow an ally.",
                             Difficulty = 3,
-                            IsMyMain = false,
+                            IsMyMain = true,
                             Name = "Jetpack Cat",
                             Role = "Support",
                             SubRole = "Tactician"
@@ -135,7 +135,7 @@ namespace GamingWebsite.Migrations
                             Id = 8,
                             Description = "Ninja healer with seeking talismans, Swift Step teleport and Protection Suzu to cleanse and protect allies.",
                             Difficulty = 4,
-                            IsMyMain = false,
+                            IsMyMain = true,
                             Name = "Kiriko",
                             Role = "Support",
                             SubRole = "Medic"
@@ -275,7 +275,7 @@ namespace GamingWebsite.Migrations
                             Id = 22,
                             Description = "Close-range tank with a shotgun and an axe that causes bleeding. Her shout gives the team health and speed.",
                             Difficulty = 3,
-                            IsMyMain = false,
+                            IsMyMain = true,
                             Name = "Junker Queen",
                             Role = "Tank",
                             SubRole = "Stalwart"
@@ -295,7 +295,7 @@ namespace GamingWebsite.Migrations
                             Id = 24,
                             Description = "Heat-based automatic weapon and a stunning javelin. Fortify makes her tougher and unstoppable.",
                             Difficulty = 2,
-                            IsMyMain = false,
+                            IsMyMain = true,
                             Name = "Orisa",
                             Role = "Tank",
                             SubRole = "Bruiser"
@@ -305,7 +305,7 @@ namespace GamingWebsite.Migrations
                             Id = 25,
                             Description = "Two-form tank. Fires projectiles and sets barriers as an omnic, then punches out energy waves in Nemesis Form.",
                             Difficulty = 3,
-                            IsMyMain = false,
+                            IsMyMain = true,
                             Name = "Ramattra",
                             Role = "Tank",
                             SubRole = "Stalwart"
@@ -335,7 +335,7 @@ namespace GamingWebsite.Migrations
                             Id = 28,
                             Description = "Gravity tank who absorbs projectiles into extra health and throws debris to knock enemies down.",
                             Difficulty = 3,
-                            IsMyMain = false,
+                            IsMyMain = true,
                             Name = "Sigma",
                             Role = "Tank",
                             SubRole = "Stalwart"
@@ -405,7 +405,7 @@ namespace GamingWebsite.Migrations
                             Id = 35,
                             Description = "Revolver sharpshooter whose combat roll reloads his gun. Deadeye locks on to enemies.",
                             Difficulty = 3,
-                            IsMyMain = false,
+                            IsMyMain = true,
                             Name = "Cassidy",
                             Role = "Damage",
                             SubRole = "Sharpshooter"
@@ -455,7 +455,7 @@ namespace GamingWebsite.Migrations
                             Id = 40,
                             Description = "Bow sharpshooter with charged arrows, a revealing Sonic Arrow and the ability to climb walls.",
                             Difficulty = 4,
-                            IsMyMain = false,
+                            IsMyMain = true,
                             Name = "Hanzo",
                             Role = "Damage",
                             SubRole = "Sharpshooter"
@@ -465,7 +465,7 @@ namespace GamingWebsite.Migrations
                             Id = 41,
                             Description = "Explosives specialist with a bouncing launcher, a knockback mine and an immobilizing trap.",
                             Difficulty = 2,
-                            IsMyMain = false,
+                            IsMyMain = true,
                             Name = "Junkrat",
                             Role = "Damage",
                             SubRole = "Specialist"
@@ -475,7 +475,7 @@ namespace GamingWebsite.Migrations
                             Id = 42,
                             Description = "Slows enemies with her blaster, fires long-range icicles and survives with Cryo-Freeze.",
                             Difficulty = 3,
-                            IsMyMain = false,
+                            IsMyMain = true,
                             Name = "Mei",
                             Role = "Damage",
                             SubRole = "Specialist"
@@ -535,7 +535,7 @@ namespace GamingWebsite.Migrations
                             Id = 48,
                             Description = "Assault rifle, sprint, Helix Rockets and a Biotic Field that heals. A great all-rounder.",
                             Difficulty = 2,
-                            IsMyMain = false,
+                            IsMyMain = true,
                             Name = "Soldier: 76",
                             Role = "Damage",
                             SubRole = "Specialist"

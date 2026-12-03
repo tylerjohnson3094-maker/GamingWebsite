@@ -14,6 +14,10 @@ namespace GamingWebsite.Models
         [StringLength(20)]
         public string Role { get; set; } = string.Empty;   // Tank, Damage, Support
 
+        [Required]
+        [StringLength(20)]
+        public string SubRole { get; set; } = string.Empty; // Stalwart, Flanker, Tactician, etc.
+
         [StringLength(500)]
         public string Description { get; set; } = string.Empty;
 

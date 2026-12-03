@@ -1,30 +1,183 @@
+:root {
+    --ow-orange: #f99e1a;
+    --ow-orange-dark: #d97f00;
+    --ow-bg: #0b1220;
+    --ow-panel: #151f33;
+    --ow-text: #e6ecf5;
+    --role-tank: #4a9eff;
+    --role-damage: #ff5a4a;
+    --role-support: #3ddc84;
+}
+
 html {
-  font-size: 14px;
+    font-size: 14px;
+    position: relative;
+    min-height: 100%;
 }
 
 @media (min-width: 768px) {
-  html {
-    font-size: 16px;
-  }
-}
-
-.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
-  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
-}
-
-html {
-  position: relative;
-  min-height: 100%;
+    html {
+        font-size: 16px;
+    }
 }
 
 body {
-  margin-bottom: 60px;
+    margin-bottom: 60px;
+    font-family: 'Barlow', sans-serif;
+    color: var(--ow-text);
+    background: radial-gradient(circle at 15% 0%, rgba(249, 158, 26, 0.18), transparent 45%), radial-gradient(circle at 90% 100%, rgba(33, 143, 254, 0.18), transparent 45%), var(--ow-bg);
+    background-attachment: fixed;
 }
 
-.hero-banner {
-    background: linear-gradient(135deg, #1b2838, #f99e1a);
+/* Headings get the Overwatch-style condensed look */
+h1, h2, h3, h4, h5, h6, .navbar-brand {
+    font-family: 'Barlow Condensed', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+h1 {
+    color: var(--ow-orange);
+}
+
+a {
+    color: var(--ow-orange);
+}
+
+    a:hover {
+        color: #ffc266;
+    }
+
+/* Navbar */
+.ow-navbar {
+    background: rgba(7, 12, 22, 0.95);
+    border-bottom: 2px solid var(--ow-orange);
 }
 
 .navbar-brand {
-    font-weight: bold;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--ow-orange) !important;
+}
+
+.ow-navbar .nav-link {
+    font-family: 'Barlow Condensed', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 1.1rem;
+    color: var(--ow-text);
+}
+
+    .ow-navbar .nav-link:hover {
+        color: var(--ow-orange);
+    }
+
+.dropdown-menu {
+    background-color: #0f1829;
+    border: 1px solid rgba(249, 158, 26, 0.4);
+}
+
+.dropdown-item:hover {
+    background-color: rgba(249, 158, 26, 0.2);
+    color: var(--ow-orange);
+}
+
+/* Main content panel */
+main[role="main"] {
+    background: rgba(21, 31, 51, 0.85);
+    border: 1px solid rgba(249, 158, 26, 0.25);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-top: 1rem;
+}
+
+/* Home page banner */
+.hero-banner {
+    background: linear-gradient(135deg, rgba(11, 18, 32, 0.9), rgba(33, 143, 254, 0.45) 55%, rgba(249, 158, 26, 0.85));
+    border: 1px solid rgba(249, 158, 26, 0.5);
+}
+
+/* Cards */
+.ow-card {
+    background: linear-gradient(160deg, #1b2a47, #121b2e);
+    border: 1px solid rgba(249, 158, 26, 0.3);
+    border-radius: 10px;
+    padding: 1.25rem;
+    height: 100%;
+    transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+    .ow-card:hover {
+        transform: translateY(-4px);
+        border-color: var(--ow-orange);
+    }
+
+/* Buttons */
+.btn-warning {
+    background-color: var(--ow-orange);
+    border-color: var(--ow-orange);
+    color: #111;
+    font-weight: 600;
+}
+
+    .btn-warning:hover {
+        background-color: var(--ow-orange-dark);
+        border-color: var(--ow-orange-dark);
+    }
+
+.btn-outline-warning {
+    color: var(--ow-orange);
+    border-color: var(--ow-orange);
+}
+
+    .btn-outline-warning:hover,
+    .btn-outline-warning.active {
+        background-color: var(--ow-orange);
+        color: #111;
+    }
+
+/* Hero database table */
+.table {
+    --bs-table-bg: transparent;
+    --bs-table-hover-bg: rgba(249, 158, 26, 0.12);
+}
+
+    .table thead th {
+        font-family: 'Barlow Condensed', sans-serif;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--ow-orange);
+        border-bottom: 2px solid var(--ow-orange);
+    }
+
+.main-hero {
+    background-color: rgba(249, 158, 26, 0.12);
+    font-weight: 600;
+}
+
+/* Role badges */
+.badge.role-tank {
+    background-color: var(--role-tank);
+    color: #06223f;
+}
+
+.badge.role-damage {
+    background-color: var(--role-damage);
+    color: #3d0a05;
+}
+
+.badge.role-support {
+    background-color: var(--role-support);
+    color: #07381d;
+}
+
+/* Footer */
+.footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    white-space: nowrap;
+    line-height: 60px;
+    background: #070c16;
+    border-top: 1px solid rgba(249, 158, 26, 0.4) !important;
 }

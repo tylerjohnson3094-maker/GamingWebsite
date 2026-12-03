@@ -13,9 +13,18 @@ namespace GamingWebsite.Controllers
             _context = context;
         }
 
-        public async Task<IActionResult> Index()
+        public async Task<IActionResult> Index(string? role)
         {
-            var heroes = await _context.Heroes
+            var query = _context.Heroes.AsQueryable();
+
+            if (!string.IsNullOrEmpty(role))
+            {
+                query = query.Where(h => h.Role == role);
+            }
+
+            ViewData["SelectedRole"] = role;
+
+            var heroes = await query
                 .OrderBy(h => h.Role)
                 .ThenBy(h => h.Name)
                 .ToListAsync();

@@ -50,6 +50,11 @@ namespace GamingWebsite.Migrations
                         .HasMaxLength(20)
                         .HasColumnType("nvarchar(20)");
 
+                    b.Property<string>("SubRole")
+                        .IsRequired()
+                        .HasMaxLength(20)
+                        .HasColumnType("nvarchar(20)");
+
                     b.HasKey("Id");
 
                     b.ToTable("Heroes");
@@ -58,92 +63,542 @@ namespace GamingWebsite.Migrations
                         new
                         {
                             Id = 1,
-                            Description = "Long-range healer with a biotic rifle, sleep dart and Biotic Grenade.",
+                            Description = "Long-range healer who also hurts enemies with her rifle. Sleep Dart and Biotic Grenade swing fights.",
                             Difficulty = 4,
                             IsMyMain = true,
                             Name = "Ana",
-                            Role = "Support"
+                            Role = "Support",
+                            SubRole = "Tactician"
                         },
                         new
                         {
                             Id = 2,
-                            Description = "Frontline support with a flail, shield, Repair Packs and team-wide armor.",
+                            Description = "Melee support with a flail, a shield and Repair Packs. Rally gives the whole team armor.",
                             Difficulty = 3,
                             IsMyMain = true,
                             Name = "Brigitte",
-                            Role = "Support"
+                            Role = "Support",
+                            SubRole = "Survivor"
                         },
                         new
                         {
                             Id = 3,
-                            Description = "Flying healer who heals or boosts damage with her Caduceus Staff.",
-                            Difficulty = 2,
+                            Description = "Burst-fire support who can lob a healing projectile. Regenerative Burst heals him and nearby allies.",
+                            Difficulty = 3,
                             IsMyMain = false,
-                            Name = "Mercy",
-                            Role = "Support"
+                            Name = "Baptiste",
+                            Role = "Support",
+                            SubRole = "Tactician"
                         },
                         new
                         {
                             Id = 4,
-                            Description = "Speedy wall-riding support who heals and speed-boosts with music.",
+                            Description = "Newest support, added in Season 5. Heals and damages with the same mid-range weapon and uses drones to boost an ally.",
                             Difficulty = 3,
                             IsMyMain = false,
-                            Name = "Lucio",
-                            Role = "Support"
+                            Name = "Doctrine",
+                            Role = "Support",
+                            SubRole = "Survivor"
                         },
                         new
                         {
                             Id = 5,
-                            Description = "Ninja healer with Protection Suzu that cleanses and makes allies invulnerable.",
-                            Difficulty = 4,
+                            Description = "Solar-powered support with a long-range rifle, a healing beam and a placeable Healing Pylon.",
+                            Difficulty = 3,
                             IsMyMain = false,
-                            Name = "Kiriko",
-                            Role = "Support"
+                            Name = "Illari",
+                            Role = "Support",
+                            SubRole = "Survivor"
                         },
                         new
                         {
                             Id = 6,
-                            Description = "Armored knight with a huge barrier shield and a hammer.",
-                            Difficulty = 2,
+                            Description = "Flying support whose healing projectiles also damage enemies. Lifeline lets the cat tow an ally.",
+                            Difficulty = 3,
                             IsMyMain = false,
-                            Name = "Reinhardt",
-                            Role = "Tank"
+                            Name = "Jetpack Cat",
+                            Role = "Support",
+                            SubRole = "Tactician"
                         },
                         new
                         {
                             Id = 7,
-                            Description = "Mech pilot who can eat projectiles with her Defense Matrix.",
+                            Description = "Burst-fire support with homing Pulsar Torpedoes that heal allies over time.",
                             Difficulty = 3,
                             IsMyMain = false,
-                            Name = "D.Va",
-                            Role = "Tank"
+                            Name = "Juno",
+                            Role = "Support",
+                            SubRole = "Survivor"
                         },
                         new
                         {
                             Id = 8,
-                            Description = "Fast flanker who blinks and rewinds time.",
+                            Description = "Ninja healer with seeking talismans, Swift Step teleport and Protection Suzu to cleanse and protect allies.",
                             Difficulty = 4,
                             IsMyMain = false,
-                            Name = "Tracer",
-                            Role = "Damage"
+                            Name = "Kiriko",
+                            Role = "Support",
+                            SubRole = "Medic"
                         },
                         new
                         {
                             Id = 9,
-                            Description = "Reliable rifle-wielding soldier with sprint and a healing field.",
-                            Difficulty = 2,
+                            Description = "Healer with a chargeable healing blossom, a thorn volley and a Petal Platform that launches allies upward.",
+                            Difficulty = 3,
                             IsMyMain = false,
-                            Name = "Soldier: 76",
-                            Role = "Damage"
+                            Name = "Lifeweaver",
+                            Role = "Support",
+                            SubRole = "Medic"
                         },
                         new
                         {
                             Id = 10,
-                            Description = "Cyborg ninja who deflects projectiles and dashes through enemies.",
+                            Description = "Wall-riding support whose music either heals or speeds up nearby allies. Soundwave knocks enemies away.",
+                            Difficulty = 3,
+                            IsMyMain = false,
+                            Name = "Lúcio",
+                            Role = "Support",
+                            SubRole = "Tactician"
+                        },
+                        new
+                        {
+                            Id = 11,
+                            Description = "Flying healer whose staff heals or boosts damage. Guardian Angel moves her to a teammate and Resurrect revives allies.",
+                            Difficulty = 2,
+                            IsMyMain = false,
+                            Name = "Mercy",
+                            Role = "Support",
+                            SubRole = "Medic"
+                        },
+                        new
+                        {
+                            Id = 12,
+                            Description = "Bounces a healing hat between allies and uses Binding Chain to hinder an enemy.",
+                            Difficulty = 3,
+                            IsMyMain = false,
+                            Name = "Mizuki",
+                            Role = "Support",
+                            SubRole = "Survivor"
+                        },
+                        new
+                        {
+                            Id = 13,
+                            Description = "Heals allies with Biotic Grasp, drains enemies with a long-range beam and escapes with Fade.",
+                            Difficulty = 2,
+                            IsMyMain = false,
+                            Name = "Moira",
+                            Role = "Support",
+                            SubRole = "Medic"
+                        },
+                        new
+                        {
+                            Id = 14,
+                            Description = "Hacker support with a machine pistol, a healing Hotfix and a teleport beacon.",
+                            Difficulty = 4,
+                            IsMyMain = false,
+                            Name = "Sombra",
+                            Role = "Support",
+                            SubRole = "Tactician"
+                        },
+                        new
+                        {
+                            Id = 15,
+                            Description = "Fires a damaging water orb, places a healing stream on an ally and rides water with Rushing Torrent.",
+                            Difficulty = 3,
+                            IsMyMain = false,
+                            Name = "Wuyang",
+                            Role = "Support",
+                            SubRole = "Survivor"
+                        },
+                        new
+                        {
+                            Id = 16,
+                            Description = "Floating support with three orbs: one damages, one weakens enemies and one heals. Transcendence makes him invulnerable.",
+                            Difficulty = 4,
+                            IsMyMain = false,
+                            Name = "Zenyatta",
+                            Role = "Support",
+                            SubRole = "Tactician"
+                        },
+                        new
+                        {
+                            Id = 17,
+                            Description = "Tank with a plasma saber and a heavy machine gun. The frontal barrier lets D.Mon strike forward and push enemies back.",
+                            Difficulty = 3,
+                            IsMyMain = false,
+                            Name = "D.Mon",
+                            Role = "Tank",
+                            SubRole = "Stalwart"
+                        },
+                        new
+                        {
+                            Id = 18,
+                            Description = "Mech pilot who flies with boosters and eats projectiles with Defense Matrix. Can eject from the mech.",
+                            Difficulty = 3,
+                            IsMyMain = false,
+                            Name = "D.Va",
+                            Role = "Tank",
+                            SubRole = "Initiator"
+                        },
+                        new
+                        {
+                            Id = 19,
+                            Description = "Tank with a medium-range beam and a segmented barrier. Her sonic push stuns enemies who hit a wall.",
+                            Difficulty = 3,
+                            IsMyMain = false,
+                            Name = "Domina",
+                            Role = "Tank",
+                            SubRole = "Stalwart"
+                        },
+                        new
+                        {
+                            Id = 20,
+                            Description = "Short-range brawler who charges Rocket Punch for big knockback and leaps in with Seismic Slam.",
+                            Difficulty = 4,
+                            IsMyMain = false,
+                            Name = "Doomfist",
+                            Role = "Tank",
+                            SubRole = "Initiator"
+                        },
+                        new
+                        {
+                            Id = 21,
+                            Description = "Guards against frontal damage while firing homing spikes. His spiked wall damages and knocks back nearby enemies.",
+                            Difficulty = 3,
+                            IsMyMain = false,
+                            Name = "Hazard",
+                            Role = "Tank",
+                            SubRole = "Initiator"
+                        },
+                        new
+                        {
+                            Id = 22,
+                            Description = "Close-range tank with a shotgun and an axe that causes bleeding. Her shout gives the team health and speed.",
+                            Difficulty = 3,
+                            IsMyMain = false,
+                            Name = "Junker Queen",
+                            Role = "Tank",
+                            SubRole = "Stalwart"
+                        },
+                        new
+                        {
+                            Id = 23,
+                            Description = "Charges forward to stomp and launch enemies. Cardiac Overdrive cuts damage taken and heals nearby allies.",
+                            Difficulty = 2,
+                            IsMyMain = false,
+                            Name = "Mauga",
+                            Role = "Tank",
+                            SubRole = "Bruiser"
+                        },
+                        new
+                        {
+                            Id = 24,
+                            Description = "Heat-based automatic weapon and a stunning javelin. Fortify makes her tougher and unstoppable.",
+                            Difficulty = 2,
+                            IsMyMain = false,
+                            Name = "Orisa",
+                            Role = "Tank",
+                            SubRole = "Bruiser"
+                        },
+                        new
+                        {
+                            Id = 25,
+                            Description = "Two-form tank. Fires projectiles and sets barriers as an omnic, then punches out energy waves in Nemesis Form.",
+                            Difficulty = 3,
+                            IsMyMain = false,
+                            Name = "Ramattra",
+                            Role = "Tank",
+                            SubRole = "Stalwart"
+                        },
+                        new
+                        {
+                            Id = 26,
+                            Description = "Armored knight with a rocket hammer, a frontal barrier and a charge that pins enemies to walls.",
+                            Difficulty = 2,
+                            IsMyMain = false,
+                            Name = "Reinhardt",
+                            Role = "Tank",
+                            SubRole = "Stalwart"
+                        },
+                        new
+                        {
+                            Id = 27,
+                            Description = "Shotgun tank who drags enemies in with Chain Hook and heals with Take a Breather.",
+                            Difficulty = 2,
+                            IsMyMain = false,
+                            Name = "Roadhog",
+                            Role = "Tank",
+                            SubRole = "Bruiser"
+                        },
+                        new
+                        {
+                            Id = 28,
+                            Description = "Gravity tank who absorbs projectiles into extra health and throws debris to knock enemies down.",
+                            Difficulty = 3,
+                            IsMyMain = false,
+                            Name = "Sigma",
+                            Role = "Tank",
+                            SubRole = "Stalwart"
+                        },
+                        new
+                        {
+                            Id = 29,
+                            Description = "Leaping tank with an electric cone weapon and a protective energy dome.",
+                            Difficulty = 2,
+                            IsMyMain = false,
+                            Name = "Winston",
+                            Role = "Tank",
+                            SubRole = "Initiator"
+                        },
+                        new
+                        {
+                            Id = 30,
+                            Description = "Rolling tank who swings around the map on a grappling claw, damaging enemies on impact.",
+                            Difficulty = 5,
+                            IsMyMain = false,
+                            Name = "Wrecking Ball",
+                            Role = "Tank",
+                            SubRole = "Initiator"
+                        },
+                        new
+                        {
+                            Id = 31,
+                            Description = "Beam tank with two barriers. The damage her barriers soak up powers up her weapon.",
+                            Difficulty = 3,
+                            IsMyMain = false,
+                            Name = "Zarya",
+                            Role = "Tank",
+                            SubRole = "Bruiser"
+                        },
+                        new
+                        {
+                            Id = 32,
+                            Description = "Flanker with fire fans that shoot fiery projectiles. Dancing Blaze dodges damage and heals her.",
+                            Difficulty = 3,
+                            IsMyMain = false,
+                            Name = "Anran",
+                            Role = "Damage",
+                            SubRole = "Flanker"
+                        },
+                        new
+                        {
+                            Id = 33,
+                            Description = "Rifle sharpshooter who can zoom in, knock enemies back with the coach gun and blow things up with dynamite.",
+                            Difficulty = 3,
+                            IsMyMain = false,
+                            Name = "Ashe",
+                            Role = "Damage",
+                            SubRole = "Sharpshooter"
+                        },
+                        new
+                        {
+                            Id = 34,
+                            Description = "Switches between a slow, powerful assault form and a mobile recon form. Grenades bounce off walls.",
+                            Difficulty = 2,
+                            IsMyMain = false,
+                            Name = "Bastion",
+                            Role = "Damage",
+                            SubRole = "Specialist"
+                        },
+                        new
+                        {
+                            Id = 35,
+                            Description = "Revolver sharpshooter whose combat roll reloads his gun. Deadeye locks on to enemies.",
+                            Difficulty = 3,
+                            IsMyMain = false,
+                            Name = "Cassidy",
+                            Role = "Damage",
+                            SubRole = "Sharpshooter"
+                        },
+                        new
+                        {
+                            Id = 36,
+                            Description = "Flying recon hero with triple shots and sticky bombs. Her focusing beam punishes low-health targets.",
+                            Difficulty = 4,
+                            IsMyMain = false,
+                            Name = "Echo",
+                            Role = "Damage",
+                            SubRole = "Recon"
+                        },
+                        new
+                        {
+                            Id = 37,
+                            Description = "Burst rifle that tightens its aim when zoomed in, plus a grenade that goes off after it bounces.",
+                            Difficulty = 3,
+                            IsMyMain = false,
+                            Name = "Emre",
+                            Role = "Damage",
+                            SubRole = "Specialist"
+                        },
+                        new
+                        {
+                            Id = 38,
+                            Description = "Wraps enemies in an explosive bola. Quick Dash refreshes her high-speed explosive bolt.",
+                            Difficulty = 3,
+                            IsMyMain = false,
+                            Name = "Freja",
+                            Role = "Damage",
+                            SubRole = "Recon"
+                        },
+                        new
+                        {
+                            Id = 39,
+                            Description = "Cyborg ninja who throws shuriken, deflects projectiles and dashes through enemies with Swift Strike.",
                             Difficulty = 5,
                             IsMyMain = false,
                             Name = "Genji",
-                            Role = "Damage"
+                            Role = "Damage",
+                            SubRole = "Flanker"
+                        },
+                        new
+                        {
+                            Id = 40,
+                            Description = "Bow sharpshooter with charged arrows, a revealing Sonic Arrow and the ability to climb walls.",
+                            Difficulty = 4,
+                            IsMyMain = false,
+                            Name = "Hanzo",
+                            Role = "Damage",
+                            SubRole = "Sharpshooter"
+                        },
+                        new
+                        {
+                            Id = 41,
+                            Description = "Explosives specialist with a bouncing launcher, a knockback mine and an immobilizing trap.",
+                            Difficulty = 2,
+                            IsMyMain = false,
+                            Name = "Junkrat",
+                            Role = "Damage",
+                            SubRole = "Specialist"
+                        },
+                        new
+                        {
+                            Id = 42,
+                            Description = "Slows enemies with her blaster, fires long-range icicles and survives with Cryo-Freeze.",
+                            Difficulty = 3,
+                            IsMyMain = false,
+                            Name = "Mei",
+                            Role = "Damage",
+                            SubRole = "Specialist"
+                        },
+                        new
+                        {
+                            Id = 43,
+                            Description = "Flying recon hero with a long-range rocket launcher, Concussive Blast and Hover Jets.",
+                            Difficulty = 3,
+                            IsMyMain = false,
+                            Name = "Pharah",
+                            Role = "Damage",
+                            SubRole = "Recon"
+                        },
+                        new
+                        {
+                            Id = 44,
+                            Description = "Close-range flanker with two shotguns. Teleports, turns invulnerable in Wraith Form and heals by dealing damage.",
+                            Difficulty = 2,
+                            IsMyMain = false,
+                            Name = "Reaper",
+                            Role = "Damage",
+                            SubRole = "Flanker"
+                        },
+                        new
+                        {
+                            Id = 45,
+                            Description = "Flanker with rapid-fire pistols and a motorbike she can launch forward. Evade dashes and grants overhealth.",
+                            Difficulty = 3,
+                            IsMyMain = false,
+                            Name = "Shion",
+                            Role = "Damage",
+                            SubRole = "Flanker"
+                        },
+                        new
+                        {
+                            Id = 46,
+                            Description = "Assault rifle shoots in a spiral and tracks marked enemies. Can grapple to her Anchor Drone.",
+                            Difficulty = 3,
+                            IsMyMain = false,
+                            Name = "Sierra",
+                            Role = "Damage",
+                            SubRole = "Recon"
+                        },
+                        new
+                        {
+                            Id = 47,
+                            Description = "Rapid-fire railgun that builds energy for a piercing charged shot. Power Slide cancels into a high jump.",
+                            Difficulty = 4,
+                            IsMyMain = false,
+                            Name = "Sojourn",
+                            Role = "Damage",
+                            SubRole = "Sharpshooter"
+                        },
+                        new
+                        {
+                            Id = 48,
+                            Description = "Assault rifle, sprint, Helix Rockets and a Biotic Field that heals. A great all-rounder.",
+                            Difficulty = 2,
+                            IsMyMain = false,
+                            Name = "Soldier: 76",
+                            Role = "Damage",
+                            SubRole = "Specialist"
+                        },
+                        new
+                        {
+                            Id = 49,
+                            Description = "Short-range beam that grows stronger over time, plus a sentry turret, teleporters and a huge barrier.",
+                            Difficulty = 3,
+                            IsMyMain = false,
+                            Name = "Symmetra",
+                            Role = "Damage",
+                            SubRole = "Specialist"
+                        },
+                        new
+                        {
+                            Id = 50,
+                            Description = "Engineer who deploys a self-building turret and repairs it with his hammer.",
+                            Difficulty = 3,
+                            IsMyMain = false,
+                            Name = "Torbjörn",
+                            Role = "Damage",
+                            SubRole = "Specialist"
+                        },
+                        new
+                        {
+                            Id = 51,
+                            Description = "Blinks short distances and uses Recall to rewind her position and health. Pulse Bomb finishes fights.",
+                            Difficulty = 4,
+                            IsMyMain = false,
+                            Name = "Tracer",
+                            Role = "Damage",
+                            SubRole = "Flanker"
+                        },
+                        new
+                        {
+                            Id = 52,
+                            Description = "Hard-light greatsword combos into a heavy overhead slash. Warding Stance blocks frontal damage.",
+                            Difficulty = 4,
+                            IsMyMain = false,
+                            Name = "Vendetta",
+                            Role = "Damage",
+                            SubRole = "Flanker"
+                        },
+                        new
+                        {
+                            Id = 53,
+                            Description = "Burrows underground to become invulnerable, then bursts out to damage enemies.",
+                            Difficulty = 4,
+                            IsMyMain = false,
+                            Name = "Venture",
+                            Role = "Damage",
+                            SubRole = "Flanker"
+                        },
+                        new
+                        {
+                            Id = 54,
+                            Description = "Long-range sniper with a grappling hook for ledges and a venom mine that poisons enemies.",
+                            Difficulty = 5,
+                            IsMyMain = false,
+                            Name = "Widowmaker",
+                            Role = "Damage",
+                            SubRole = "Sharpshooter"
                         });
                 });
 #pragma warning restore 612, 618

@@ -1,7 +1,24 @@
 ﻿@{
     ViewData["Title"] = "Home";
 }
-<div class="text-center">
-    <h1 class="display-4">Welcome to My Gaming Website</h1>
-    <p>A place to share my favorite games, platforms, and gaming memories.</p>
+
+<div class="p-5 mb-4 hero-banner rounded-3 text-white">
+    <h1 class="display-4">Welcome to My Overwatch Hub</h1>
+    <p class="lead">Masters support main. Brigitte and Ana are my go-to heroes.</p>
+    <a class="btn btn-warning btn-lg" asp-controller="Heroes" asp-action="Index">Browse the Hero Database</a>
+</div>
+
+<div class="row">
+    <div class="col-md-4">
+        <h3>Why Overwatch?</h3>
+        <p>It's a team-based hero shooter where coordination matters as much as aim.</p>
+    </div>
+    <div class="col-md-4">
+        <h3>Why Support?</h3>
+        <p>Supports keep the team alive and win fights with good timing and positioning.</p>
+    </div>
+    <div class="col-md-4">
+        <h3>What's Here</h3>
+        <p>Pages on my mains, my background, and a database of heroes.</p>
+    </div>
 </div>

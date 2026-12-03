@@ -1,4 +1,9 @@
+using GamingWebsite.Data;
+using Microsoft.EntityFrameworkCore;
+
 var builder = WebApplication.CreateBuilder(args);
+builder.Services.AddDbContext<OverwatchContext>(options =>
+    options.UseSqlServer(builder.Configuration.GetConnectionString("OverwatchConnection")));
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
